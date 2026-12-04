@@ -10,7 +10,7 @@ unzip the mod, run MAFIAMOD
 
 select language
 
-find game (if it's in C:/, "copy game" or "replace existing install")
+find game (if it's in C:/, "copy game" or "replace existing install") -if you cant get it to work on your steam game, try running in administrator mode
 
 choose player name
 
